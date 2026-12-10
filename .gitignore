@@ -1,0 +1,16 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.egg-info/
+src/*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+figures/
+.venv/
+.venv-offline-test/
+vendor/wheels/
+docs/notebooks/
+docs/CONTRIBUTING.md
+site/
