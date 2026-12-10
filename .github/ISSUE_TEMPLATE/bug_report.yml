@@ -1,0 +1,35 @@
+name: Bug or Broken Notebook Report
+description: Report an error in a notebook, algorithm implementation, dataset, or setup command
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where did you run the course?
+      options:
+        - Local Python / JupyterLab
+        - Google Colab
+        - GitHub Codespaces / Binder
+        - Reading online (GitHub / GitHub Pages)
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Affected Module or File
+      placeholder: "e.g., notebooks/05_pairwise_alignment_dynamic_programming.ipynb or src/bioinfo_course/utils.py"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Paste the traceback, unexpected output, or mathematical/biological error.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?

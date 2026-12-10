@@ -1,0 +1,28 @@
+name: Curriculum Improvement or New Module Proposal
+description: Suggest clearer explanations, new exercises, biological caveats, or a new topic module
+title: "[Curriculum]: "
+labels: ["enhancement", "curriculum"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Suggestion Type
+      options:
+        - Clarify explanation / intuition in an existing module
+        - Add a new checkpoint exercise or worked example
+        - Propose a new module / topic
+        - Add or improve a reference guide / cheat sheet
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Target Audience Background
+      placeholder: "e.g., Complete beginner, wet-lab biologist, software/ML engineer"
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal Details
+      description: Describe the biological question, why it helps learners, and any small public/synthetic dataset ideas.
+    validations:
+      required: true

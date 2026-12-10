@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Open Bioinformatics: Zero-to-Professional Interactive Curriculum & Python Toolkit"
+message: "If you use this curriculum, software toolkit, or derived teaching datasets in your research, teaching, or publications, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Tejovardhan
+    family-names: Makineni
+    email: tejovardhan-makineni@users.noreply.github.com
+repository-code: "https://github.com/tejovardhan-makineni/bioinformatics"
+url: "https://tejovardhan-makineni.github.io/bioinformatics/"
+abstract: >-
+  An open-source, hands-on, offline-capable 20-module Jupyter/Python curriculum
+  and reference library (bioinfo-course) designed to teach bioinformatics from
+  first principles at zero cost. Covers quantitative foundations, molecular
+  biology, genomic file formats (FASTA, FASTQ, GFF3, VCF, PDB), k-mer and ORF
+  analysis, dynamic programming sequence alignment, position weight matrices and
+  multiple hypothesis testing, NGS quality control, variant annotation, bulk and
+  single-cell RNA-seq transcriptomics, multivariate statistics, machine learning,
+  3D protein structure and AlphaFold, phylogenetics and molecular evolution,
+  reproducible workflows, and responsible human genetics interpretation.
+keywords:
+  - bioinformatics
+  - computational-biology
+  - genomics
+  - rna-seq
+  - single-cell
+  - protein-structure
+  - alphafold
+  - phylogenetics
+  - open-education
+  - python
+  - jupyter-notebook
+license: MIT
+version: 1.0.0
+date-released: "2026-12-10"
