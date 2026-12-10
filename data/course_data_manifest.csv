@@ -1,0 +1,34 @@
+path,source,description,url
+raw/genomes/sars_cov_2_nc_045512.fasta,NCBI Nucleotide,SARS-CoV-2 Wuhan-Hu-1 reference genome FASTA,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045512.2&rettype=fasta&retmode=text
+raw/genomes/sars_cov_2_nc_045512.gb,NCBI Nucleotide,SARS-CoV-2 GenBank record with feature annotations,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045512.2&rettype=gbwithparts&retmode=text
+raw/proteins/uniprot_P69905_HBA_HUMAN.fasta,UniProt,Human hemoglobin subunit alpha protein sequence,https://rest.uniprot.org/uniprotkb/P69905.fasta
+raw/proteins/uniprot_P68871_HBB_HUMAN.fasta,UniProt,Human hemoglobin subunit beta protein sequence,https://rest.uniprot.org/uniprotkb/P68871.fasta
+raw/proteins/uniprot_P02144_MYG_HUMAN.fasta,UniProt,Human myoglobin protein sequence,https://rest.uniprot.org/uniprotkb/P02144.fasta
+raw/proteins/uniprot_P02185_MYG_PHYMC.fasta,UniProt,Sperm whale myoglobin protein sequence,https://rest.uniprot.org/uniprotkb/P02185.fasta
+raw/structures/1crn.pdb,RCSB PDB,Crambin protein structure in PDB format,https://files.rcsb.org/download/1CRN.pdb
+raw/ml/wdbc.data,UCI Machine Learning Repository,Wisconsin Diagnostic Breast Cancer feature table,https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wdbc.data
+raw/ml/wdbc.names,UCI Machine Learning Repository,Wisconsin Diagnostic Breast Cancer dataset notes,https://archive.ics.uci.edu/ml/machine-learning-databases/breast-cancer-wisconsin/wdbc.names
+raw/rnaseq/GSE71176_sample_metadata.txt,Galaxy Training Network / GEO GSE71176,Sample metadata for mouse B-cell p53 RNA-seq counts,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/GSE71176_sample_metadata.txt
+raw/rnaseq/Mus_musculus.NCBIM37.65.gtf.gz,Galaxy Training Network / Ensembl,Mouse gene annotation GTF for the RNA-seq teaching dataset,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/Mus_musculus.NCBIM37.65.gtf.gz
+raw/rnaseq/counts/p53_mock_1.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for p53_mock_1,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/p53_mock_1.csv
+raw/rnaseq/counts/p53_mock_2.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for p53_mock_2,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/p53_mock_2.csv
+raw/rnaseq/counts/p53_mock_3.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for p53_mock_3,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/p53_mock_3.csv
+raw/rnaseq/counts/p53_mock_4.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for p53_mock_4,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/p53_mock_4.csv
+raw/rnaseq/counts/p53_IR_1.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for p53_IR_1,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/p53_IR_1.csv
+raw/rnaseq/counts/p53_IR_2.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for p53_IR_2,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/p53_IR_2.csv
+raw/rnaseq/counts/p53_IR_3.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for p53_IR_3,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/p53_IR_3.csv
+raw/rnaseq/counts/p53_IR_4.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for p53_IR_4,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/p53_IR_4.csv
+raw/rnaseq/counts/null_mock_1.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for null_mock_1,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/null_mock_1.csv
+raw/rnaseq/counts/null_mock_2.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for null_mock_2,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/null_mock_2.csv
+raw/rnaseq/counts/null_IR_1.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for null_IR_1,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/null_IR_1.csv
+raw/rnaseq/counts/null_IR_2.csv,Galaxy Training Network / GEO GSE71176,RNA-seq gene counts for null_IR_2,https://raw.githubusercontent.com/pacthoen/BMW2_RNA_clust_vis/refs/heads/main/data/null_IR_2.csv
+derived/simulated_sars_reads.fastq,Derived from NCBI NC_045512.2,Synthetic short-read FASTQ for quality-control lessons,generated locally by scripts/download_course_data.py
+derived/toy_variants.vcf,Derived from NCBI NC_045512.2,Synthetic VCF for variant-format lessons,generated locally by scripts/download_course_data.py
+processed/software_catalog.csv,Curated from official project pages and documentation,Offline catalog of open-source and commonly used bioinformatics and AI-biology tools,generated locally by scripts/download_course_data.py
+processed/educational_variant_catalog.csv,Synthetic teaching panel informed by public clinical genetics concepts,Educational human genetics variant interpretation catalog; not for diagnosis,generated locally by scripts/download_course_data.py
+processed/educational_hair_loss_prs_markers.csv,Synthetic teaching panel informed by polygenic risk concepts,Toy androgenetic alopecia polygenic score markers; not clinical,generated locally by scripts/download_course_data.py
+derived/educational_human_genotypes.csv,Synthetic teaching sample,Synthetic human genotype calls for learning disease/trait interpretation,generated locally by scripts/download_course_data.py
+derived/globin_evolution_panel.fasta,"UniProt vertebrate globins (P68871, P68873, P02024, P69905, P02144, P02185)",Homologous vertebrate hemoglobin and myoglobin sequences for phylogenetics,generated locally by scripts/download_course_data.py
+derived/viral_phylogeny_benchmark.fasta,Derived from NCBI NC_045512.2 under Jukes-Cantor evolution,Ground-truth viral lineage alignment for molecular clock and UPGMA benchmarking,generated locally by scripts/download_course_data.py
+derived/single_cell_pbmc_counts.csv,Synthetic PBMC single-cell UMI panel anchored on canonical human immune markers,240-droplet x 72-gene single-cell RNA-seq UMI count matrix with QC outliers,generated locally by scripts/download_course_data.py
+derived/single_cell_pbmc_metadata.csv,Synthetic PBMC single-cell teaching metadata,Ground-truth population and QC annotations for single-cell RNA-seq lessons,generated locally by scripts/download_course_data.py

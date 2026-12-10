@@ -1,0 +1,9 @@
+marker_id,locus,risk_allele,sample_dosage,effect_beta,note
+AGA_TOY_001,AR/EDA2R region,A,1,0.3,Toy androgenetic alopecia marker; not clinical.
+AGA_TOY_002,20p11 region,G,2,0.22,Toy common-variant effect.
+AGA_TOY_003,WNT signaling locus,T,0,0.18,Toy common-variant effect.
+AGA_TOY_004,hair follicle development locus,C,1,0.16,Toy common-variant effect.
+AGA_TOY_005,androgen response locus,G,1,0.12,Toy common-variant effect.
+AGA_TOY_006,keratin biology locus,A,0,0.1,Toy common-variant effect.
+AGA_TOY_007,immune/inflammation locus,T,2,0.08,Toy common-variant effect.
+AGA_TOY_008,extracellular matrix locus,C,1,0.06,Toy common-variant effect.

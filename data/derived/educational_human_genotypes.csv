@@ -1,0 +1,8 @@
+variant_id,gene,genotype,alt_copies,quality,source
+CFTR_F508del_teaching,CFTR,REF/ALT,1,99,synthetic_teaching_sample
+HBB_HbS_teaching,HBB,REF/ALT,1,98,synthetic_teaching_sample
+F5_Leiden_teaching,F5,REF/REF,0,97,synthetic_teaching_sample
+HFE_C282Y_teaching,HFE,REF/ALT,1,94,synthetic_teaching_sample
+BRCA1_teaching_absent,BRCA1,REF/REF,0,99,synthetic_teaching_sample
+APOE_e4_teaching,APOE,REF/ALT,1,92,synthetic_teaching_sample
+VUS_teaching_001,GENE_UNKNOWN,REF/ALT,1,88,synthetic_teaching_sample

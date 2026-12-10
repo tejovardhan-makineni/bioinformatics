@@ -1,0 +1,13 @@
+sample,Genotype,Treatment
+p53_mock_1,wt,mock
+p53_mock_2,wt,mock
+p53_mock_3,wt,mock
+p53_mock_4,wt,mock
+null_mock_1,ko,mock
+null_mock_2,ko,mock
+p53_IR_1,wt,IR
+p53_IR_2,wt,IR
+p53_IR_3,wt,IR
+p53_IR_4,wt,IR
+null_IR_1,ko,IR
+null_IR_2,ko,IR

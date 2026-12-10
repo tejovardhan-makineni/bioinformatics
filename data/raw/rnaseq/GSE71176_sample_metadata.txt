@@ -1,0 +1,13 @@
+sampleMetadata	Genotype	Treatment
+p53_mock_1.csv	wt	mock
+p53_mock_2.csv	wt	mock
+p53_mock_3.csv	wt	mock
+p53_mock_4.csv	wt	mock
+null_mock_1.csv	null	mock
+null_mock_2.csv	null	mock
+p53_IR_1.csv	wt	IR
+p53_IR_2.csv	wt	IR
+p53_IR_3.csv	wt	IR
+p53_IR_4.csv	wt	IR
+null_IR_1.csv	null	IR
+null_IR_2.csv	null	IR
