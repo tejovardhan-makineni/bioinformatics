@@ -1,0 +1,88 @@
+site_name: "Open Bioinformatics: Zero-to-Professional"
+site_description: "Free, open-source, 20-module interactive bioinformatics curriculum and first-principles Python toolkit by Tejovardhan Makineni."
+site_author: "Tejovardhan Makineni"
+site_url: "https://tejovardhan-makineni.github.io/bioinformatics/"
+repo_name: "tejovardhan-makineni/bioinformatics"
+repo_url: "https://github.com/tejovardhan-makineni/bioinformatics"
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+  - mkdocs-jupyter:
+      include_source: true
+      execute: false
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Study Guides:
+      - Learning Roadmaps: ROADMAP.md
+      - Cheat Sheet (Formats & Math): CHEATSHEET.md
+      - Glossary (A-Z): GLOSSARY.md
+      - Capstone & Portfolio Rubric: CAPSTONE_RUBRIC.md
+  - "Part I: Foundations":
+      - "00 - Course Orientation": notebooks/00_course_orientation.ipynb
+      - "01 - Python, Math & Probability": notebooks/01_python_math_and_data_foundations.ipynb
+      - "02 - Molecular Biology from Zero": notebooks/02_molecular_biology_from_zero.ipynb
+  - "Part II: Formats, Sequences & Alignment":
+      - "03 - Formats & Coordinates": notebooks/03_sequence_formats_and_databases.ipynb
+      - "04 - DNA k-mers, CpG & ORFs": notebooks/04_dna_sequence_analysis_kmers_orfs.ipynb
+      - "05 - Pairwise Alignment (NW & SW)": notebooks/05_pairwise_alignment_dynamic_programming.ipynb
+      - "06 - Motifs, PWMs & Multiple Testing": notebooks/06_motifs_probability_multiple_testing.ipynb
+  - "Part III: Sequencing & Variants":
+      - "07 - NGS Reads, FASTQ QC & N50": notebooks/07_ngs_fastq_qc_assembly_concepts.ipynb
+      - "08 - Genome Annotation & Variants": notebooks/08_genome_annotation_variant_analysis.ipynb
+  - "Part IV: Bulk & Single-Cell Omics & ML":
+      - "09 - Bulk RNA-seq & Volcano DE": notebooks/09_rnaseq_counts_normalization_de.ipynb
+      - "10 - PCA, SVD & Clustering": notebooks/10_multivariate_statistics_pca_clustering.ipynb
+      - "11 - Machine Learning for Bio": notebooks/11_machine_learning_for_bioinformatics.ipynb
+      - "19 - Single-Cell RNA-seq Foundations": notebooks/19_single_cell_rnaseq_foundations.ipynb
+  - "Part V: Structure, AlphaFold & Evolution":
+      - "12 - Protein Structure & Contact Maps": notebooks/12_protein_bioinformatics_structure.ipynb
+      - "15 - AlphaFold & AI in Biology": notebooks/15_alphafold_and_ai_in_biology.ipynb
+      - "18 - Phylogenetics & Molecular Evolution": notebooks/18_phylogenetics_and_molecular_evolution.ipynb
+  - "Part VI: Workflows, Ecosystem & Genetics":
+      - "13 - Reproducible Research Capstone": notebooks/13_reproducible_research_capstone.ipynb
+      - "14 - End-to-End DNA Workflows": notebooks/14_dna_analysis_workflows.ipynb
+      - "16 - Open-Source Bio & AI Ecosystem": notebooks/16_open_source_bioinformatics_ai_ecosystem.ipynb
+      - "17 - Human Genetics & Disease Risk": notebooks/17_human_genetics_traits_disease_risk.ipynb
+  - Contributing: CONTRIBUTING.md
